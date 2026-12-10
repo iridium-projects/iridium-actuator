@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/iridium-actuator.main.iml" filepath="$PROJECT_DIR$/.idea/modules/iridium-actuator.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/iridium-actuator.test.iml" filepath="$PROJECT_DIR$/.idea/modules/iridium-actuator.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-610357108/iridium-framework.iridium-codegen.main.iml" filepath="$PROJECT_DIR$/.idea/modules/-610357108/iridium-framework.iridium-codegen.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-610357108/iridium-framework.iridium-codegen.test.iml" filepath="$PROJECT_DIR$/.idea/modules/-610357108/iridium-framework.iridium-codegen.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/534799321/iridium-framework.iridium-config.main.iml" filepath="$PROJECT_DIR$/.idea/modules/534799321/iridium-framework.iridium-config.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/534799321/iridium-framework.iridium-config.test.iml" filepath="$PROJECT_DIR$/.idea/modules/534799321/iridium-framework.iridium-config.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1743571446/iridium-framework.iridium-core.main.iml" filepath="$PROJECT_DIR$/.idea/modules/1743571446/iridium-framework.iridium-core.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1743571446/iridium-framework.iridium-core.test.iml" filepath="$PROJECT_DIR$/.idea/modules/1743571446/iridium-framework.iridium-core.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1743587841/iridium-framework.iridium-data.main.iml" filepath="$PROJECT_DIR$/.idea/modules/1743587841/iridium-framework.iridium-data.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-1781816541/iridium-framework.iridium-event.jmh.iml" filepath="$PROJECT_DIR$/.idea/modules/-1781816541/iridium-framework.iridium-event.jmh.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-1781816541/iridium-framework.iridium-event.main.iml" filepath="$PROJECT_DIR$/.idea/modules/-1781816541/iridium-framework.iridium-event.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-1781816541/iridium-framework.iridium-event.test.iml" filepath="$PROJECT_DIR$/.idea/modules/-1781816541/iridium-framework.iridium-event.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-2021957107/iridium-framework.iridium-log.main.iml" filepath="$PROJECT_DIR$/.idea/modules/-2021957107/iridium-framework.iridium-log.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-2021957107/iridium-framework.iridium-log.test.iml" filepath="$PROJECT_DIR$/.idea/modules/-2021957107/iridium-framework.iridium-log.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/527795065/iridium-framework.iridium-serialization.main.iml" filepath="$PROJECT_DIR$/.idea/modules/527795065/iridium-framework.iridium-serialization.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/527795065/iridium-framework.iridium-serialization.test.iml" filepath="$PROJECT_DIR$/.idea/modules/527795065/iridium-framework.iridium-serialization.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/2062026128/iridium-framework.iridium-validation.main.iml" filepath="$PROJECT_DIR$/.idea/modules/2062026128/iridium-framework.iridium-validation.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/2062026128/iridium-framework.iridium-validation.test.iml" filepath="$PROJECT_DIR$/.idea/modules/2062026128/iridium-framework.iridium-validation.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-2021946851/iridium-framework.iridium-web.main.iml" filepath="$PROJECT_DIR$/.idea/modules/-2021946851/iridium-framework.iridium-web.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-2021946851/iridium-framework.iridium-web.test.iml" filepath="$PROJECT_DIR$/.idea/modules/-2021946851/iridium-framework.iridium-web.test.iml" />
+    </modules>
+  </component>
+</project>

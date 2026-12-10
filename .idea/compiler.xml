@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.48/6858f13541bab505384f07053c5a7b539bbfd3e3/lombok-1.18.48.jar" />
+        </processorPath>
+        <module name="iridium-actuator.test" />
+        <module name="iridium-framework.iridium-core.test" />
+        <module name="iridium-framework.iridium-codegen.test" />
+        <module name="iridium-framework.iridium-config.test" />
+        <module name="iridium-framework.iridium-serialization.test" />
+        <module name="iridium-framework.iridium-event.test" />
+        <module name="iridium-framework.iridium-data.test" />
+        <module name="iridium-framework.iridium-web.test" />
+        <module name="iridium-framework.iridium-log.test" />
+        <module name="iridium-framework.iridium-codegen.main" />
+        <module name="iridium-framework.iridium-log.main" />
+        <module name="iridium-framework.iridium-validation.test" />
+      </profile>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.48/6858f13541bab505384f07053c5a7b539bbfd3e3/lombok-1.18.48.jar" />
+          <entry name="$PROJECT_DIR$/../iridium-framework/iridium-codegen/build/libs/iridium-codegen-0.0.1.jar" />
+          <entry name="$PROJECT_DIR$/../forgery/forgery-jodist/build/libs/forgery-jodist-0.0.1.jar" />
+          <entry name="$PROJECT_DIR$/../forgery/forgery-api/build/libs/forgery-api-0.0.1.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.io7m.jodist/com.io7m.jodist.core/2.0.1/841c692d94bf845fd3c35ecb206db49c4205d83b/com.io7m.jodist.core-2.0.1.jar" />
+        </processorPath>
+        <module name="iridium-framework.iridium-config.main" />
+        <module name="iridium-framework.iridium-event.main" />
+        <module name="iridium-framework.iridium-serialization.main" />
+        <module name="iridium-framework.iridium-core.main" />
+        <module name="iridium-framework.iridium-data.main" />
+        <module name="iridium-framework.iridium-web.main" />
+        <module name="iridium-framework.iridium-validation.main" />
+      </profile>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.openjdk.jmh/jmh-generator-annprocess/1.37/da93888682df163144edf9b13d2b78e54166063a/jmh-generator-annprocess-1.37.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.openjdk.jmh/jmh-core/1.37/896f27e49105b35ea1964319c83d12082e7a79ef/jmh-core-1.37.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/net.sf.jopt-simple/jopt-simple/5.0.4/4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c/jopt-simple-5.0.4.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-math3/3.6.1/e4ba98f1d4b3c80ec46392f25e094a6a2e58fcbf/commons-math3-3.6.1.jar" />
+        </processorPath>
+        <module name="iridium-framework.iridium-event.jmh" />
+      </profile>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.48/6858f13541bab505384f07053c5a7b539bbfd3e3/lombok-1.18.48.jar" />
+          <entry name="$PROJECT_DIR$/../iridium-framework/iridium-web/build/libs/iridium-web-0.0.1.jar" />
+          <entry name="$PROJECT_DIR$/../iridium-framework/iridium-codegen/build/libs/iridium-codegen-0.0.1.jar" />
+          <entry name="$PROJECT_DIR$/../iridium-framework/iridium-config/build/libs/iridium-config-0.0.1.jar" />
+          <entry name="$PROJECT_DIR$/../iridium-framework/iridium-validation/build/libs/iridium-validation-0.0.1.jar" />
+          <entry name="$PROJECT_DIR$/../iridium-framework/iridium-serialization/build/libs/iridium-serialization-0.0.1.jar" />
+          <entry name="$PROJECT_DIR$/../iridium-framework/iridium-core/build/libs/iridium-core-0.0.1.jar" />
+          <entry name="$PROJECT_DIR$/../forgery/forgery-jodist/build/libs/forgery-jodist-0.0.1.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.slf4j/slf4j-api/2.0.16/172931663a09a1fa515567af5fbef00897d3c04/slf4j-api-2.0.16.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.yaml/snakeyaml/2.3/936b36210e27320f920536f695cf1af210c44586/snakeyaml-2.3.jar" />
+          <entry name="$PROJECT_DIR$/../forgery/forgery-api/build/libs/forgery-api-0.0.1.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.io7m.jodist/com.io7m.jodist.core/2.0.1/841c692d94bf845fd3c35ecb206db49c4205d83b/com.io7m.jodist.core-2.0.1.jar" />
+        </processorPath>
+        <module name="iridium-actuator.main" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel target="25" />
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_STRING" value="-parameters" />
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="forgery" options="" />
+      <module name="forgery.forgery-api" options="" />
+      <module name="forgery.forgery-api.main" options="" />
+      <module name="forgery.forgery-api.test" options="" />
+      <module name="forgery.forgery-jodist" options="" />
+      <module name="forgery.forgery-jodist.main" options="" />
+      <module name="forgery.forgery-jodist.test" options="" />
+      <module name="iridium-conventions" options="" />
+      <module name="iridium-conventions.main" options="" />
+      <module name="iridium-conventions.test" options="" />
+      <module name="iridium-framework" options="" />
+      <module name="iridium-framework.buildSrc" options="" />
+      <module name="iridium-framework.buildSrc.main" options="" />
+      <module name="iridium-framework.buildSrc.test" options="" />
+      <module name="iridium-framework.main" options="" />
+      <module name="iridium-framework.test" options="" />
+      <module name="iridium-gradle" options="" />
+      <module name="iridium-gradle.iridium" options="" />
+      <module name="iridium-gradle.iridium-bom" options="" />
+      <module name="iridium-gradle.iridium-gradle-plugin" options="" />
+      <module name="iridium-gradle.iridium-gradle-plugin.main" options="" />
+      <module name="iridium-gradle.iridium-gradle-plugin.test" options="" />
+      <module name="iridium-gradle.iridium.main" options="" />
+      <module name="iridium-gradle.iridium.test" options="" />
+    </option>
+  </component>
+</project>
