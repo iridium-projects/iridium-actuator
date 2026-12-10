@@ -17,6 +17,10 @@ pluginManagement {
         if (framework.resolve("settings.gradle.kts").isFile) {
             includeBuild(framework)
         }
+        val openapi = file("../iridium-openapi")
+        if (openapi.resolve("settings.gradle.kts").isFile) {
+            includeBuild(openapi)
+        }
     }
 
     repositories {

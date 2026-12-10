@@ -9,7 +9,9 @@ iridiumExtension {
 
 dependencies {
     api("cc.asylum:iridium-web")
+    api("cc.asylum:iridium-openapi:0.0.1")
     annotationProcessor("cc.asylum:iridium-web")
+    annotationProcessor("cc.asylum:iridium-openapi:0.0.1")
 }
 
 repositories {
