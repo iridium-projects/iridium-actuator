@@ -1,6 +1,8 @@
 plugins {
-    alias(libs.plugins.iridium.extension)
-    alias(libs.plugins.iridium.test)
+    alias(iridiumLibs.plugins.iridium.extension)
+    id("iridium.java")
+    id("iridium.publish")
+    id("iridium.test")
 }
 
 iridiumExtension {
@@ -8,12 +10,6 @@ iridiumExtension {
 }
 
 dependencies {
-    api("cc.asylum:iridium-web")
-    api("cc.asylum:iridium-openapi:0.0.1")
-    annotationProcessor("cc.asylum:iridium-web")
-    annotationProcessor("cc.asylum:iridium-openapi:0.0.1")
-}
-
-repositories {
-    mavenCentral()
+    api(iridiumLibs.iridium.openapi)
+    annotationProcessor(iridiumLibs.iridium.openapi)
 }

@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
   <component name="GradleSettings">
     <option name="linkedExternalProjectsSettings">
       <GradleProjectSettings>
@@ -45,6 +46,11 @@
                   <project path="$PROJECT_DIR$/../iridium-gradle/iridium-gradle-plugin" />
                 </projects>
               </build>
+              <build path="$PROJECT_DIR$/../iridium-openapi" name="iridium-openapi">
+                <projects>
+                  <project path="$PROJECT_DIR$/../iridium-openapi" />
+                </projects>
+              </build>
             </builds>
           </compositeBuild>
         </compositeConfiguration>
@@ -72,6 +78,7 @@
             <option value="$PROJECT_DIR$/../iridium-gradle/iridium" />
             <option value="$PROJECT_DIR$/../iridium-gradle/iridium-bom" />
             <option value="$PROJECT_DIR$/../iridium-gradle/iridium-gradle-plugin" />
+            <option value="$PROJECT_DIR$/../iridium-openapi" />
           </set>
         </option>
       </GradleProjectSettings>
