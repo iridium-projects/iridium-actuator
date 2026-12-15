@@ -14,9 +14,17 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
+/**
+ * Collects JVM runtime metrics for the actuator metrics endpoint.
+ */
 @Component
 public final class JvmMetricsService {
 
+    /**
+     * Returns the current JVM metrics.
+     *
+     * @return the metrics mapped by section
+     */
     public Map<String, Object> metrics() {
         final RuntimeMXBean runtime = ManagementFactory.getRuntimeMXBean();
         final MemoryUsage heap = ManagementFactory.getMemoryMXBean().getHeapMemoryUsage();

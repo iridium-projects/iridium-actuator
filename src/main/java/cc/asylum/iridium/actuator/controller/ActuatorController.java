@@ -15,6 +15,10 @@ import lombok.RequiredArgsConstructor;
 
 import java.util.Map;
 
+/**
+ * Exposes actuator endpoints for application health, information and JVM
+ * metrics.
+ */
 @OpenApiTag(
     name = "Actuator",
     description = "Actuator endpoints exposing application health, information and JVM metrics.")
@@ -47,6 +51,11 @@ public final class ActuatorController {
                                   exampleName = "down")
                   })
   })
+  /**
+   * Returns the aggregated health status of the application.
+   *
+   * @return the health response with an HTTP status matching the health
+   */
   @GET("/health")
   public Response<Map<String, Object>> health() {
     final Health health = this.healthService.health();
@@ -72,6 +81,11 @@ public final class ActuatorController {
                                   + "\"version\":\"6.8.0\",\"arch\":\"amd64\"}}",
                           exampleName = "application"))
   })
+  /**
+   * Returns application, runtime and operating system information.
+   *
+   * @return the information response
+   */
   @GET("/info")
   public Response<Map<String, Object>> info() {
     return Response.ok(this.infoService.info());
@@ -100,6 +114,11 @@ public final class ActuatorController {
                                   + "\"vmVersion\":\"25+36\"}}",
                           exampleName = "metrics"))
   })
+  /**
+   * Returns JVM runtime metrics.
+   *
+   * @return the metrics response
+   */
   @GET("/metrics")
   public Response<Map<String, Object>> metrics() {
     return Response.ok(this.jvmMetricsService.metrics());

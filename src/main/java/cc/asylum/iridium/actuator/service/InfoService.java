@@ -5,9 +5,17 @@ import cc.asylum.iridium.core.component.Component;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
+/**
+ * Collects application, runtime and operating system information.
+ */
 @Component
 public final class InfoService {
 
+  /**
+   * Returns the application information.
+   *
+   * @return the information mapped by section
+   */
   public Map<String, Object> info() {
     final Map<String, Object> info = new LinkedHashMap<>();
 

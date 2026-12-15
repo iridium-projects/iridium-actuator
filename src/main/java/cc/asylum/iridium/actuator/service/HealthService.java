@@ -14,6 +14,10 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
+/**
+ * Aggregates the registered health indicators into the actuator health
+ * response.
+ */
 @Component
 @RequiredArgsConstructor
 public final class HealthService {
@@ -26,6 +30,11 @@ public final class HealthService {
 
   private final ActuatorConfiguration configuration;
 
+  /**
+   * Checks every registered indicator and aggregates their status.
+   *
+   * @return the aggregated health
+   */
   public Health health() {
     final List<HealthIndicator> indicators = BeanPool.instance().all(HealthIndicator.class);
     if (indicators.isEmpty()) {
@@ -45,6 +54,12 @@ public final class HealthService {
     return new Health(aggregate(statuses), Map.of("components", components));
   }
 
+  /**
+   * Builds the response body for a health result.
+   *
+   * @param health the health to render
+   * @return the response body
+   */
   public Map<String, Object> response(final Health health) {
     final Map<String, Object> body = new LinkedHashMap<>();
     body.put("status", health.status().name());
