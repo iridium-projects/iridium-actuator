@@ -101,7 +101,6 @@ public final class JvmMetricsService {
     }
 
     private static String property(final String name) {
-        final String value = System.getProperty(name);
-        return value == null ? "unknown" : value;
+        return System.getProperty(name, "unknown");
     }
 }

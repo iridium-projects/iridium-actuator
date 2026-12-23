@@ -1,6 +1,7 @@
 package cc.asylum.iridium.actuator.service;
 
 import cc.asylum.iridium.core.component.Component;
+import cc.asylum.iridium.core.util.StringUtils;
 
 import java.util.LinkedHashMap;
 import java.util.Map;
@@ -45,11 +46,10 @@ public final class InfoService {
     final Package pkg = InfoService.class.getPackage();
     final String version = pkg == null ? null : pkg.getImplementationVersion();
 
-    return version == null || version.isBlank() ? "unknown" : version;
+    return StringUtils.firstNonBlank(version, "unknown");
   }
 
   private static String property(final String name) {
-    final String value = System.getProperty(name);
-    return value == null ? "unknown" : value;
+    return System.getProperty(name, "unknown");
   }
 }

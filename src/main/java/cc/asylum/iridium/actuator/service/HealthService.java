@@ -6,6 +6,7 @@ import cc.asylum.iridium.actuator.health.HealthIndicator;
 import cc.asylum.iridium.actuator.health.HealthStatus;
 import cc.asylum.iridium.core.bean.BeanPool;
 import cc.asylum.iridium.core.component.Component;
+import cc.asylum.iridium.core.util.StringUtils;
 import lombok.RequiredArgsConstructor;
 
 import java.util.ArrayList;
@@ -107,14 +108,12 @@ public final class HealthService {
       return "indicator" + index;
     }
 
-    final String base = simple.endsWith("HealthIndicator")
-        ? simple.substring(0, simple.length() - "HealthIndicator".length())
-        : simple;
+    final String base = StringUtils.stripSuffix(simple, "HealthIndicator");
 
     if (base.isEmpty()) {
       return "indicator" + index;
     }
 
-    return Character.toLowerCase(base.charAt(0)) + base.substring(1);
+    return StringUtils.decapitalize(base);
   }
 }
