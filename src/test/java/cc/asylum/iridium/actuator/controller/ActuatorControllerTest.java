@@ -7,6 +7,7 @@ import cc.asylum.iridium.actuator.service.JvmMetricsService;
 import cc.asylum.iridium.web.response.Response;
 import org.junit.jupiter.api.Test;
 
+import java.util.List;
 import java.util.Map;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -15,7 +16,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 final class ActuatorControllerTest {
 
   private final ActuatorController controller = new ActuatorController(
-      new HealthService(new ActuatorConfiguration(false)),
+      new HealthService(new ActuatorConfiguration(false), List.of()),
       new InfoService(),
       new JvmMetricsService());
 

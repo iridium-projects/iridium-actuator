@@ -4,7 +4,6 @@ import cc.asylum.iridium.actuator.config.ActuatorConfiguration;
 import cc.asylum.iridium.actuator.health.Health;
 import cc.asylum.iridium.actuator.health.HealthIndicator;
 import cc.asylum.iridium.actuator.health.HealthStatus;
-import cc.asylum.iridium.core.bean.BeanPool;
 import cc.asylum.iridium.core.component.Component;
 import cc.asylum.iridium.core.util.StringUtils;
 import lombok.RequiredArgsConstructor;
@@ -30,6 +29,7 @@ public final class HealthService {
       HealthStatus.UNKNOWN);
 
   private final ActuatorConfiguration configuration;
+  private final List<HealthIndicator> indicators;
 
   /**
    * Checks every registered indicator and aggregates their status.
@@ -37,16 +37,15 @@ public final class HealthService {
    * @return the aggregated health
    */
   public Health health() {
-    final List<HealthIndicator> indicators = BeanPool.instance().all(HealthIndicator.class);
-    if (indicators.isEmpty()) {
+    if (this.indicators.isEmpty()) {
       return Health.up();
     }
 
     final Map<String, Object> components = new LinkedHashMap<>();
     final List<HealthStatus> statuses = new ArrayList<>();
 
-    for (int i = 0; i < indicators.size(); i++) {
-      final HealthIndicator indicator = indicators.get(i);
+    for (int i = 0; i < this.indicators.size(); i++) {
+      final HealthIndicator indicator = this.indicators.get(i);
       final Health health = check(indicator);
       statuses.add(health.status());
       components.put(componentName(indicator, i), component(health));
