@@ -1,7 +1,7 @@
-package cc.asylum.iridium.actuator.config;
+package io.iridium4j.actuator.config;
 
-import cc.asylum.iridium.config.ConfigurationProperties;
-import cc.asylum.iridium.config.Default;
+import io.iridium4j.config.ConfigurationProperties;
+import io.iridium4j.config.Default;
 
 /**
  * Configuration for the actuator endpoints.

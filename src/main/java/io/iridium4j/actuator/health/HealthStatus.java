@@ -1,4 +1,4 @@
-package cc.asylum.iridium.actuator.health;
+package io.iridium4j.actuator.health;
 
 /**
  * Health status of the application together with the HTTP status it maps to.

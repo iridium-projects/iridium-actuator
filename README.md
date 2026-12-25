@@ -8,7 +8,7 @@ snapshot of general JVM statistics.
 
 ```kotlin
 dependencies {
-    implementation("cc.asylum:iridium-actuator:0.0.1")
+    implementation("io.iridium4j:iridium-actuator:0.0.1")
 }
 ```
 

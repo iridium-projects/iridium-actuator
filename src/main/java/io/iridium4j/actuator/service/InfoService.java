@@ -1,7 +1,7 @@
-package cc.asylum.iridium.actuator.service;
+package io.iridium4j.actuator.service;
 
-import cc.asylum.iridium.core.component.Component;
-import cc.asylum.iridium.core.util.StringUtils;
+import io.iridium4j.core.component.Component;
+import io.iridium4j.core.util.StringUtils;
 
 import java.util.LinkedHashMap;
 import java.util.Map;

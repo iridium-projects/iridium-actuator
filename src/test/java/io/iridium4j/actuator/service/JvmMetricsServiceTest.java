@@ -1,4 +1,4 @@
-package cc.asylum.iridium.actuator.service;
+package io.iridium4j.actuator.service;
 
 import org.junit.jupiter.api.Test;
 

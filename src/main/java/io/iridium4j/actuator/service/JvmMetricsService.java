@@ -1,6 +1,6 @@
-package cc.asylum.iridium.actuator.service;
+package io.iridium4j.actuator.service;
 
-import cc.asylum.iridium.core.component.Component;
+import io.iridium4j.core.component.Component;
 
 import java.lang.management.ClassLoadingMXBean;
 import java.lang.management.GarbageCollectorMXBean;

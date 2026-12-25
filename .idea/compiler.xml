@@ -56,17 +56,17 @@
       <profile name="Gradle Imported" enabled="true">
         <outputRelativeToContentRoot value="true" />
         <processorPath useClasspath="false">
-          <entry name="$MAVEN_REPOSITORY$/cc/asylum/iridium-openapi/0.0.1/iridium-openapi-0.0.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/iridium4j-openapi/0.0.1/iridium-openapi-0.0.1.jar" />
           <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.48/6858f13541bab505384f07053c5a7b539bbfd3e3/lombok-1.18.48.jar" />
-          <entry name="$MAVEN_REPOSITORY$/cc/asylum/iridium-codegen/0.0.1/iridium-codegen-0.0.1.jar" />
-          <entry name="$MAVEN_REPOSITORY$/cc/asylum/iridium-web/0.0.1/iridium-web-0.0.1.jar" />
-          <entry name="$MAVEN_REPOSITORY$/cc/asylum/iridium-config/0.0.1/iridium-config-0.0.1.jar" />
-          <entry name="$MAVEN_REPOSITORY$/cc/asylum/iridium-validation/0.0.1/iridium-validation-0.0.1.jar" />
-          <entry name="$MAVEN_REPOSITORY$/cc/asylum/iridium-serialization/0.0.1/iridium-serialization-0.0.1.jar" />
-          <entry name="$MAVEN_REPOSITORY$/cc/asylum/iridium-core/0.0.1/iridium-core-0.0.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/iridium4j-codegen/0.0.1/iridium-codegen-0.0.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/iridium4j-web/0.0.1/iridium-web-0.0.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/iridium4j-config/0.0.1/iridium-config-0.0.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/iridium4j-validation/0.0.1/iridium-validation-0.0.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/iridium4j-serialization/0.0.1/iridium-serialization-0.0.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/iridium4j-core/0.0.1/iridium-core-0.0.1.jar" />
           <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/io.swagger.core.v3/swagger-core/2.2.54/8ae8ffd6ba7aadff7388dd291a8b8a266cf7820a/swagger-core-2.2.54.jar" />
-          <entry name="$MAVEN_REPOSITORY$/cc/asylum/iridium-log/0.0.1/iridium-log-0.0.1.jar" />
-          <entry name="$MAVEN_REPOSITORY$/cc/asylum/forgery-jodist/0.0.1/forgery-jodist-0.0.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/iridium4j-log/0.0.1/iridium-log-0.0.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/iridium4j/forgery-jodist/0.0.1/forgery-jodist-0.0.1.jar" />
           <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.slf4j/slf4j-api/2.0.17/d9e58ac9c7779ba3bf8142aff6c830617a7fe60f/slf4j-api-2.0.17.jar" />
           <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.datatype/jackson-datatype-jsr310/2.22.1/3377a0589c1b0e62bbe245ac8e9f56fa7d7b8bb9/jackson-datatype-jsr310-2.22.1.jar" />
           <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-databind/2.22.1/9e2fb91831cce9cb9262909cd76647508949f232/jackson-databind-2.22.1.jar" />
@@ -81,7 +81,7 @@
           <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/jakarta.validation/jakarta.validation-api/2.0.2/5eacc6522521f7eacb081f95cee1e231648461e7/jakarta.validation-api-2.0.2.jar" />
           <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/jakarta.activation/jakarta.activation-api/1.2.2/99f53adba383cb1bf7c3862844488574b559621f/jakarta.activation-api-1.2.2.jar" />
           <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.io7m.jodist/com.io7m.jodist.core/2.0.1/841c692d94bf845fd3c35ecb206db49c4205d83b/com.io7m.jodist.core-2.0.1.jar" />
-          <entry name="$MAVEN_REPOSITORY$/cc/asylum/forgery-api/0.0.1/forgery-api-0.0.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/iridium4j/forgery-api/0.0.1/forgery-api-0.0.1.jar" />
         </processorPath>
         <module name="iridium-actuator.main" />
       </profile>

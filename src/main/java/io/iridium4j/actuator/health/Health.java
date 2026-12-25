@@ -1,4 +1,4 @@
-package cc.asylum.iridium.actuator.health;
+package io.iridium4j.actuator.health;
 
 import java.util.Collections;
 import java.util.LinkedHashMap;

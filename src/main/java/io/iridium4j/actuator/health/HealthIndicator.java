@@ -1,4 +1,4 @@
-package cc.asylum.iridium.actuator.health;
+package io.iridium4j.actuator.health;
 
 /**
  * Provides a health check for a component.

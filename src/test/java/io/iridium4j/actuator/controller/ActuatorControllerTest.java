@@ -1,10 +1,10 @@
-package cc.asylum.iridium.actuator.controller;
+package io.iridium4j.actuator.controller;
 
-import cc.asylum.iridium.actuator.config.ActuatorConfiguration;
-import cc.asylum.iridium.actuator.service.HealthService;
-import cc.asylum.iridium.actuator.service.InfoService;
-import cc.asylum.iridium.actuator.service.JvmMetricsService;
-import cc.asylum.iridium.web.response.Response;
+import io.iridium4j.actuator.config.ActuatorConfiguration;
+import io.iridium4j.actuator.service.HealthService;
+import io.iridium4j.actuator.service.InfoService;
+import io.iridium4j.actuator.service.JvmMetricsService;
+import io.iridium4j.web.response.Response;
 import org.junit.jupiter.api.Test;
 
 import java.util.List;

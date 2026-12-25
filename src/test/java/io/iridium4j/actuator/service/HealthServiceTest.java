@@ -1,9 +1,9 @@
-package cc.asylum.iridium.actuator.service;
+package io.iridium4j.actuator.service;
 
-import cc.asylum.iridium.actuator.config.ActuatorConfiguration;
-import cc.asylum.iridium.actuator.health.Health;
-import cc.asylum.iridium.actuator.health.HealthIndicator;
-import cc.asylum.iridium.actuator.health.HealthStatus;
+import io.iridium4j.actuator.config.ActuatorConfiguration;
+import io.iridium4j.actuator.health.Health;
+import io.iridium4j.actuator.health.HealthIndicator;
+import io.iridium4j.actuator.health.HealthStatus;
 import org.junit.jupiter.api.Test;
 
 import java.util.List;

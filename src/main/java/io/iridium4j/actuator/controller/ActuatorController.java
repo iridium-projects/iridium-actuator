@@ -1,16 +1,16 @@
-package cc.asylum.iridium.actuator.controller;
+package io.iridium4j.actuator.controller;
 
-import cc.asylum.iridium.actuator.health.Health;
-import cc.asylum.iridium.actuator.service.HealthService;
-import cc.asylum.iridium.actuator.service.InfoService;
-import cc.asylum.iridium.actuator.service.JvmMetricsService;
-import cc.asylum.iridium.web.openapi.annotation.OpenApi;
-import cc.asylum.iridium.web.openapi.annotation.OpenApiOperation;
-import cc.asylum.iridium.web.openapi.annotation.OpenApiResponse;
-import cc.asylum.iridium.web.openapi.annotation.OpenApiTag;
-import cc.asylum.iridium.web.controller.RestController;
-import cc.asylum.iridium.web.controller.mapping.GET;
-import cc.asylum.iridium.web.response.Response;
+import io.iridium4j.actuator.health.Health;
+import io.iridium4j.actuator.service.HealthService;
+import io.iridium4j.actuator.service.InfoService;
+import io.iridium4j.actuator.service.JvmMetricsService;
+import io.iridium4j.web.openapi.annotation.OpenApi;
+import io.iridium4j.web.openapi.annotation.OpenApiOperation;
+import io.iridium4j.web.openapi.annotation.OpenApiResponse;
+import io.iridium4j.web.openapi.annotation.OpenApiTag;
+import io.iridium4j.web.controller.RestController;
+import io.iridium4j.web.controller.mapping.GET;
+import io.iridium4j.web.response.Response;
 import lombok.RequiredArgsConstructor;
 
 import java.util.Map;

@@ -1,9 +1,9 @@
-package cc.asylum.iridium.actuator;
+package io.iridium4j.actuator;
 
-import cc.asylum.iridium.core.bean.BeanPool;
-import cc.asylum.iridium.web.response.Response;
-import cc.asylum.iridium.web.router.Request;
-import cc.asylum.iridium.web.router.Router;
+import io.iridium4j.core.bean.BeanPool;
+import io.iridium4j.web.response.Response;
+import io.iridium4j.web.router.Request;
+import io.iridium4j.web.router.Router;
 import org.junit.jupiter.api.Test;
 
 import java.util.Map;
